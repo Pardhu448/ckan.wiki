@@ -1,6 +1,6 @@
 Following are the steps involved in setting up CLIxDataRepository on local or server. Please refer [this](https://docs.ckan.org/en/latest/maintaining/installing/install-from-docker-compose.html) for more detailed instructions:
 1. Clone 'clix_datarepository_ckan'. We will be using the master branch as it was working fine for us.
-2. Move into 'clix_datarepository_ckan'. Navigate to docker folder with 'cd contrib/docker'
+2. Move into 'clix_datarepository_ckan'. Navigate to docker folder with `cd contrib/docker`
 3. Copy template environment variables file - 'cp .env.template .env'. This file contains all the environment variables which go as input into docker-compose
 4. Inside '.env' file, If the setup is on a server change CKAN_SITE_URL to '<server ip address>', otherwise we can leave it to default value
 5. Run 'docker-compose up -d' from inside the docker folder. Now ckan site will be up
