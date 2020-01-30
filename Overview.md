@@ -1,6 +1,6 @@
 [ckan](https://ckan.org/) is designed for sharing and collaborating over data across and in between organisations. It has been applied at different levels of an organisation - from a small research group to the level of federal government. All the usual functionalities of a typical data repository are provided out of the box with basic installation. And it is highly extensible for any specific organisational needs. One of the important ideas behind ckan is federated control and maintenance of data in any organisation.
 
-Currently, it is based on pylons/pyramid framework. There is an active development going on to port entire project into flask framework. Most of the features available on UI can be accomplished with an API. 
+Currently, it is based on [pylons/pyramid](https://pylonsproject.org/) framework. There is an active development going on to port entire project into flask framework. Most of the features available on UI can be accomplished with an API. 
 
 System itself consists of the following independent services:
 * db - backend postgresql database
