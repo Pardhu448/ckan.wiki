@@ -5,9 +5,9 @@ Following are the steps involved in setting up CLIxDataRepository on local or se
 4. Inside '.env' file, If the setup is on a server change CKAN_SITE_URL to '<server ip address>', otherwise we can leave it to default value
 5. Run `docker-compose up -d` from inside the docker folder. Now ckan site will be up
 6. Follow these steps to create aliases to mounted docker volumes for our convenience:
-     - `export VOL_CKAN_HOME=`docker volume inspect docker_ckan_home | jq -r -c '.[] | .Mountpoint'``
-     - `export VOL_CKAN_CONFIG=`docker volume inspect docker_ckan_config | jq -r -c '.[] | .Mountpoint'``
-     - `export VOL_CKAN_STORAGE=`docker volume inspect docker_ckan_storage | jq -r -c '.[] | .Mountpoint'``
+     - export VOL_CKAN_HOME=`docker volume inspect docker_ckan_home | jq -r -c '.[] | .Mountpoint'`
+     - export VOL_CKAN_CONFIG=`docker volume inspect docker_ckan_config | jq -r -c '.[] | .Mountpoint'`
+     - export VOL_CKAN_STORAGE=`docker volume inspect docker_ckan_storage | jq -r -c '.[] | .Mountpoint'`
 7. To initialise datastore, run following commands :
       - `docker exec -it db sh /docker-entrypoint-initdb.d/00_create_datastore.sh`
       - `docker exec ckan /usr/local/bin/ckan-paster --plugin=ckan datastore set-permissions -c /etc/ckan/production.ini | docker exec -i db psql -U ckan`
