@@ -23,6 +23,6 @@ Following are the steps involved in setting up CLIxDataRepository on local or se
       - set ckan.site_url to localhost or server-ip
       - To reflect these changes, run `docker-compose restart ckan`
       - To check if these changes are reflected, run `CKAN_SITE_URL/api/3/action/datastore_search?resource_id=_table_metadata`
-9. To have data sent to DataPusher, follow these steps :
-            - docker exec -it datapusher /bin/bash
-            - echo "SSL_VERIFY = 'False'" >> deployment/datapusher_settings.py
+9. To have data sent to DataPusher, follow these steps : 
+      - docker exec -it datapusher /bin/bash
+      - echo "SSL_VERIFY = 'False'" >> deployment/datapusher_settings.py
