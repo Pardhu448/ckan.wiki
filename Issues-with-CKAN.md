@@ -1,5 +1,6 @@
 Following are some of the issues identified as part of our exploration. These are known issues and we have to keep track of what CKAN community offers as a solution:
 1. Data Preview:
+* Downside of this not being available is, out of the box analysis on CKAN website of data sets in not possible
 * Any available dataset can be explored on ckan web interface as part of preview. This has interesting add-ons like geo-spatial, graph views etc
 * For this preview to be available, Datapusher needs to push data into datastore. There are two issues with this:
   1. 'unable to post to result_url' error: datapusher is not able to connect datastore. There is some connection issue. Please refer [this](https://github.com/ckan/ckan/issues/4116) and [this also](https://github.com/ckan/ckan/issues/3987) on issue tracker.
