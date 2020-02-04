@@ -26,5 +26,5 @@ Following are the steps involved in setting up CLIxDataRepository on local or se
 9. To have data sent to DataPusher, follow these steps : 
       - `docker exec -it datapusher /bin/bash`
       - `echo "SSL_VERIFY = 'False'" >> deployment/datapusher_settings.py`
-10. To get logo and images specific to clix:
+10.To get logo and images specific to clix:
       - 
